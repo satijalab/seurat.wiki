@@ -42,7 +42,7 @@ setTxtProgressBar(pb = pb, value = i)
 `// [[Rcpp::depends(RcppProgress)]]`  in the `.cpp` file. In the function, create the progress bar with 
 
 ```c++
-Progress p(num.iterations, display_progress); 
+Progress p(num_iterations, display_progress); 
 ```
 
 and update with 
