@@ -14,7 +14,7 @@ In the function definition, include a `verbose` parameter to allow the user to s
 
 If the function is write any output to the console, there are several options to choose from to print messages. Here's what you should use and when:
 
-* `message`: Should be the default, expect in the cases listed below.
+* `message`: Should be the default, except in the cases listed below.
 * `cat`: Use when designing a `show` method or any `print.*` S3 methods.
 * `warning`: Function is allowed to proceed but user should be notified (higher priority notification than message)
 * `stop`: Function should quit and print this message.
