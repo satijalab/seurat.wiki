@@ -53,3 +53,11 @@ and update with
 ```c++
 p.increment();
 ```
+
+# Plotting Functions
+
+Plotting functionality should be kept separate from any computation where possible. If the function can optionally produce plots (e.g. `FindVariableGenes`), the parameter controlling this should be named `do.plot`. When possible, plotting functions should using the [ggplot2](http://ggplot2.tidyverse.org/) framework over base R or other custom plotting frameworks. 
+
+## Return value
+
+All plotting functions that use `ggplot2` to generate the plots should return the `ggplot` object.  For constructing composite `ggplot` plots , we recommend using the `plot_grid` function from the `cowplot` package.
