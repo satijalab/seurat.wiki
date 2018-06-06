@@ -1,1 +1,1 @@
-![workflow][https://github.com/satijalab/seurat-private/wiki/workflow.svg]
+![workflow][https://raw.githubusercontent.com/wiki/satijalab/seurat-private/workflow.svg]
