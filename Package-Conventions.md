@@ -40,7 +40,7 @@ setTxtProgressBar(pb = pb, value = i)
 
 * `apply` - use functions from the `pbapply` package.
 
-* c++ code, use the RcppEigen package. Include the header file `#include <progress.hpp>` and 
+* c++ code, use the RcppProgress package. Include the header file `#include <progress.hpp>` and 
 
 `// [[Rcpp::depends(RcppProgress)]]`  in the `.cpp` file. In the function, create the progress bar with 
 
