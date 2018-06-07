@@ -61,3 +61,17 @@ Plotting functionality should be kept separate from any computation where possib
 ## Return value
 
 All plotting functions that use `ggplot2` to generate the plots should return the `ggplot` object.  For constructing composite `ggplot` plots , we recommend using the `plot_grid` function from the `cowplot` package.
+
+## Parameter options for all plots
+
+All plotting functions should have the following parameter options (if applicable) to allow for easy manipulation of the plot:
+
+* `plot.title` - accept a string for the plot title
+* `pt.size` - accepts a numeric to adjust the point size
+* `reduction.use` - accepts a string to select the dimensional reduction to use
+* `group.by` - accepts a string to set the grouping variable
+* `remove.legend` - accepts a boolean to toggle the legend off, default should be `FALSE`
+* `legend.position` - accepts a string to change the legend position
+* `dark.theme` - accepts a boolean to toggle on the dark theme, default should be `FALSE`
+* `cell.use` - accepts a vector of cell names to allowing plotting a subset of cells
+
