@@ -73,5 +73,8 @@ All plotting functions should have the following parameter options (if applicabl
 * `remove.legend` - accepts a boolean to toggle the legend off, default should be `FALSE`
 * `legend.position` - accepts a string to change the legend position
 * `dark.theme` - accepts a boolean to toggle on the dark theme, default should be `FALSE`
-* `cell.use` - accepts a vector of cell names to allowing plotting a subset of cells
+* `cells.use` - accepts a vector of cell names to allowing plotting a subset of cells
 
+# Accessing and Modifying internal slots
+
+All access to internal Seurat object slots should be done though the provided accessor(`GetXXX`)/mutator(`SetXXX) functions. 
