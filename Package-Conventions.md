@@ -26,7 +26,8 @@ If the function is write any output to the console, there are several options to
 ## Progress Bars
 
 Progress bars are great. If you want to add a progress bar to a function that uses:
-* for loops - initialize the progress bar with: 
+### For Loops
+initialize the progress bar with: 
 
 ```r 
 pb <- txtProgressBar(char = '=', style = 3)
@@ -38,12 +39,17 @@ And update in each loop iteration with:
 setTxtProgressBar(pb = pb, value = i)
 ```
 
-* `apply` - use functions from the `pbapply` package.
+### `apply`
+Use functions from the `pbapply` package.
 
-* c++ code, use the RcppProgress package. Include the header file `#include <progress.hpp>` and 
+### c++ code
+Use the RcppProgress package. Include the header file in the `.cpp` file.
+```c++
+#include <progress.hpp>
+// [[Rcpp::depends(RcppProgress)]]
+```
 
-`// [[Rcpp::depends(RcppProgress)]]`  in the `.cpp` file. In the function, create the progress bar with 
-
+In the function, create the progress bar with 
 ```c++
 Progress p(num_iterations, display_progress); 
 ```
