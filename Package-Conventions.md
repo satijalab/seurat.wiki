@@ -84,3 +84,7 @@ All plotting functions should have the following parameter options (if applicabl
 # Accessing and Modifying internal slots
 
 All access to internal Seurat object slots should be done though the provided accessor(`GetXXX`)/mutator(`SetXXX`) functions. 
+
+# Common Parameter Names
+
+* `seed.use` Setting any random seed. Preferred default is [42](https://en.wikipedia.org/wiki/42_(number)).
