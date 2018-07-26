@@ -4,13 +4,13 @@ The `Seurat` object ...
 
 | Slot | Function |
 | ---- | -------- |
-| `assays` | ... |
-| `meta.data` | ... |
-| `active.assay` | ... |
-| `active.ident` | ... |
-| `graphs` | ... |
+| `assays` | A list of assays within this object |
+| `meta.data` | Cell-level meta data |
+| `active.assay` | Name of active, or default, assay |
+| `active.ident` | Identity classes for the current object |
+| `graphs` | A list of nearest neighbor graphs |
 | `neighbors` | ... |
-| `reductions` | ... |
+| `reductions` | A list of DimReduc objects |
 | `project.name` | ... |
 | `calc.params` | ... |
 | `misc` | ... |
