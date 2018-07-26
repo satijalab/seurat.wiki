@@ -1,1 +1,1 @@
-Welcome to the seurat-private wiki!
+# Seurat Developer's Guide
