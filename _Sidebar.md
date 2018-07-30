@@ -6,6 +6,9 @@
    - Data access
    - Interaction
  - [Assay](https://github.com/satijalab/seurat-private/wiki/Assay)
+   - [Slots](https://github.com/satijalab/seurat-private/wiki/Assay#slots)
+   - [Object Information](https://github.com/satijalab/seurat-private/wiki/Assay#object-information)
+   - [Data Access](https://github.com/satijalab/seurat-private/wiki/Assay#data-access)
  - [DimReduc](https://github.com/satijalab/seurat-private/wiki/DimReduc)
 
 ## Extending Seurat
