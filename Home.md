@@ -5,3 +5,9 @@ Seurat is a toolkit for quality control, analysis, and exploration of single cel
 ## Semantics
 
 Throughout all Seurat-related documentation and writing, the following styles for distinguishing between `Seurat` objects, as well as any associated objects, and Seurat will and be used. For `Seurat` objects, or the object within R, the word 'Seurat' will always be written in monospaced text. When referring to the package Seurat, it will always be written in normal text. Both Seurat and `Seurat` will be always capitalized. This style will be used throughout documentation for Seurat as well as any vignettes and tutorials produced by the authors.
+
+## Object Overview
+
+The center of all Seurat analyses is the `Seurat` object. The `Seurat` object serves as a collection of ...
+
+<!-- Why multiple assays -->
