@@ -14,4 +14,4 @@
 ## Extending Seurat
  - [Package Conventions](https://github.com/satijalab/seurat-private/wiki/Package-Conventions)
  - Primer on R Methods
- - S3 vs S4
+ - [S3 vs S4]((https://github.com/satijalab/seurat-private/wiki/S3-vs-S4))
