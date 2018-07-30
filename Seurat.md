@@ -17,3 +17,16 @@ The `Seurat` object ...
 | `version` | ... |
 | `commands` | ... |
 | `workflows` | ... |
+
+## Object Information
+
+## Data Access
+
+## Methods
+
+Methods for the `Seurat` class can be found with the following:
+
+```R
+library(Seurat)
+utils::methods(class = 'Seurat')
+```
