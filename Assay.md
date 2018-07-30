@@ -13,7 +13,7 @@ The `Assay` class is where expression data is stored.
 
 ## Object Information
 
-Summary information about `Assay` objects can be had quickly and easily using standard R functions. Object shape/dimensions can be found using the `dim`, `ncol`, and `nrow` functions; Cell and feature names can be found using the `colnames` and `rownames` functions, respectively, or the `dimnames` function.
+Summary information about `Assay` objects can be had quickly and easily using standard R functions. Object shape/dimensions can be found using the `dim`, `ncol`, and `nrow` functions; cell and feature names can be found using the `colnames` and `rownames` functions, respectively, or the `dimnames` function.
 
 ```R
 # The following examples use the RNA assay from the PBMC 3k dataset
