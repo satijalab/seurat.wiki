@@ -54,6 +54,7 @@ NOC2L         0.376037723   1.876440
   0.013555659   0.004695980   0.005672517   0.002644177   0.027437275
         NOC2L
   0.376037723
+# Add meta data example
 ```
 
 The vector of variable features can be pulled with the `VariableFeatures` function. `VariableFeatures` can also set the vector of variable features.
@@ -61,10 +62,18 @@ The vector of variable features can be pulled with the `VariableFeatures` functi
 ```R
 > head(x = VariableFeatures(object = rna))
 [1] "PPBP"   "DOK3"   "NFE2L2" "ARVCF"  "YPEL2"  "UBE2D4"
->
+# Set variable features example
 ```
 
 The key ...
+
+```R
+> Key(object = rna)
+"rna_"
+> Key(object = rna) <- 'myRNA_'
+> Key(object = rna)
+"myRNA_'
+```
 
 ## Object interaction
 
