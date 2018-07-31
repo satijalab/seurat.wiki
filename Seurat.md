@@ -146,3 +146,29 @@ Methods for the `Seurat` class can be found with the following:
 library(Seurat)
 utils::methods(class = 'Seurat')
 ```
+
+ - `[`
+ - `[<-`
+ - `[[`
+ - `[[<-`
+ - `colMeans`
+ - `colSums`
+ - `Command`
+ - `DefaultAssay`
+ - `DefaultAssay<-`
+ - `dimnames`
+ - `dim`
+ - `GetAssayData`
+ - ~~`GetAssay`~~
+ - `HVFInfo`
+ - `Idents`
+ - `Idents<-`
+ - `merge`
+ - `names`
+ - `SetAssayData`
+ - `Stdev`
+ - `subset`
+ - `SubsetData`
+ - `VariableFeatures`
+ - `VariableFeatures<-`
+ - `WhichCells`

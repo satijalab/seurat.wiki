@@ -109,3 +109,19 @@ Methods for the `DimReduc` class can be found with the following:
 library(Seurat)
 utils::methods(class = 'DimReduc')
 ```
+
+ - `[`
+ - `[<-`
+ - `[[`
+ - `[[<-`
+ - `DefaultAssay`
+ - `DefaultAssay<-`
+ - `dim`
+ - `dimnames`
+ - `Embeddings`
+ - `Key`
+ - `length`
+ - `Loadings`
+ - `Print`
+ - `RenameCells`
+ - `Stdev`

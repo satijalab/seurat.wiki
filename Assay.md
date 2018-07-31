@@ -131,3 +131,25 @@ Methods for the `Assay` class can be found with the following:
 library(Seurat)
 utils::methods(class = 'Assay')
 ```
+
+ - `[`
+ - `[<-`
+ - `[[`
+ - `[[<-`
+ - `colMeans`
+ - `colSums`
+ - `dimnames`
+ - `dim`
+ - `GetAssayData`
+ - `HVFInfo`
+ - `Key`
+ - ~~`Key<-`~~
+ - `merge`
+ - `RenameCells`
+ - `rowMeans`
+ - `rowSums`
+ - `SetAssayData`
+ - `SubsetData`
+ - `VariableFeatures`
+ - `VariableFeatures<-`
+ - `WhichCells`
