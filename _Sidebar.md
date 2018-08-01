@@ -20,5 +20,5 @@
  - [S3 vs S4](https://github.com/satijalab/seurat-private/wiki/S3-vs-S4)
 
 ## Github
- - [Issues]
- - [Pull Requests]
+ - [Issues](https://github.com/satijalab/SeuratObject/wiki/Github#issues)
+ - [Pull Requests](https://github.com/satijalab/SeuratObject/wiki/Github#pull-requests)
