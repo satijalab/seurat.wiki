@@ -23,7 +23,7 @@ When filing an issue, it's far more likely that the issue will be resolved quick
 Don't feel bad if we can't reproduce the issue and ask for more information!
 You can check you have actually made a reproducible example by starting up a fresh R session and pasting your script in.
 ## Feature Requests
-When requesting a new feature for Seurat, please check the current documentation and glance at the [NEWS.md](https://github.com/satijalab/seurat/blob/develop/NEWS.md) file in the develop branch to make sure the feature doesn't already exist. If you already have some code for the feature but are unsure of how to incorporate it into the package, feel free to submit a pull request and we can provide some guidance there (also see the [Pull Request]() section below).
+When requesting a new feature for Seurat, please check the current documentation and glance at the [NEWS.md](https://github.com/satijalab/seurat/blob/develop/NEWS.md) file in the develop branch to make sure the feature doesn't already exist. If you already have some code for the feature but are unsure of how to incorporate it into the package, feel free to submit a pull request and we can provide some guidance there (also see the Pull Request section below).
 
 
 # Pull requests
@@ -32,8 +32,9 @@ To contribute new code or to fix a bug, please follow these steps:
 1. Push branch to github and issue pull request to the develop branch
 1. If any of the continuous integration (Travis CI and AppVeyor) tests fail, update the pull request until they pass
 1. Discuss the pull request: tell us what your contributions provides and why it would be a good fit for Seurat
-1. Iterate until either we accept the pull request or decide that it's not a good fit for Seurat
-If you're not familiar with Git or Github, [Hadley Wickham](http://r-pkgs.had.co.nz/git.html) has a great resource to start out with.
+1. Iterate until either we accept the pull request or decide that it's not a good fit for Seurat.
+
+If you're not familiar with Git or Github, here is a [great resource](http://r-pkgs.had.co.nz/git.html) to start out with.
 
 Here's a brief checklist to go over before submitting the pull request:
 
