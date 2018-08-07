@@ -16,9 +16,10 @@
 
 ## Extending Seurat
  - [Package Conventions](https://github.com/satijalab/seurat-private/wiki/Package-Conventions)
+ - [File Structure](https://github.com/satijalab/seurat-private/wiki/File-Structure)
  - Primer on R Methods
  - [S3 vs S4](https://github.com/satijalab/seurat-private/wiki/S3-vs-S4)
 
 ## Github
- - [Adding Issues](https://github.com/satijalab/SeuratObject/wiki/Github#issues)
- - [Submitting Pull Requests](https://github.com/satijalab/SeuratObject/wiki/Github#pull-requests)
+ - [Adding Issues](https://github.com/satijalab/seurat-private/wiki/Github#issues)
+ - [Submitting Pull Requests](https://github.com/satijalab/seurat-private/wiki/Github#pull-requests)
