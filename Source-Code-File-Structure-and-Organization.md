@@ -100,4 +100,4 @@ The following source files are present in Seurat's `R` directory
 | `preprocessing.R` | ... |
 | `RcppExports.R` | R functions for C++ code, not to be edited by hand |
 | `utilities.R` | ... |
-| [`visualization.R`](https://github.com/satijalab/seurat-private/wiki/Source-Code-File-Structure-and-Organization#vizualizationr) | Code for plotting data, has its own custom set of code sections |
+| [`visualization.R`](https://github.com/satijalab/seurat-private/wiki/Source-Code-File-Structure-and-Organization#visualizationr) | Code for plotting data, has its own custom set of code sections |
