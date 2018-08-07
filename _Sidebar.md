@@ -16,7 +16,7 @@
 
 ## Extending Seurat
  - [Package Conventions](https://github.com/satijalab/seurat-private/wiki/Package-Conventions)
- - [File Structure](https://github.com/satijalab/seurat-private/wiki/File-Structure)
+ - [File Structure](https://github.com/satijalab/seurat-private/wiki/Source-Code-File-Structure-and-Organization)
  - Primer on R Methods
  - [S3 vs S4](https://github.com/satijalab/seurat-private/wiki/S3-vs-S4)
 
