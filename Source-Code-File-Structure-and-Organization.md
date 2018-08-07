@@ -1,4 +1,4 @@
-Seurat's source code is sorted into several R source files. These files all contain code that logically goes together, for example `generics.R` contains generics declared by Seurat. In order to increase clarity, each file follows the same overall structure, with a couple of exceptions. All files consist of an optional [header](https://github.com/satijalab/seurat-private/wiki/File-Structure#Header), followed by [code sections](https://github.com/satijalab/seurat-private/wiki/File-Structure#Code-Sections).
+Seurat's source code is sorted into several R source files. These files all contain code that logically goes together, for example `generics.R` contains generics declared by Seurat. In order to increase clarity, each file follows the same overall structure, with a couple of exceptions. All files consist of an optional [header](https://github.com/satijalab/seurat-private/wiki/Source-Code-File-Structure-and-Organization#Header), followed by [code sections](https://github.com/satijalab/seurat-private/wiki/Source-Code-File-Structure-and-Organization#Code-Sections).
 
 ## Header
 
@@ -17,7 +17,7 @@ NULL
 
 ## Code Sections
 
-Each source file is broken into one or more code sections. Code is sectioned off into type of code, and sorted within the section [alphanumericly](https://github.com/satijalab/seurat-private/wiki/File-Structure#Code-Sorting). All code sections are denoted the same way: a hash (`#`) followed by 79 percent (`%`) symbols on the first line, a hash (`#`) followed by a space and the name of the section on the second line, and a hash (`#`) followed by 79 percent (`%`) symbols on the last line. An example section denotation is provided below
+Each source file is broken into one or more code sections. Code is sectioned off into type of code, and sorted within the section [alphanumericly](https://github.com/satijalab/seurat-private/wiki/Source-Code-File-Structure-and-Organization#Code-Sorting). All code sections are denoted the same way: a hash (`#`) followed by 79 percent (`%`) symbols on the first line, a hash (`#`) followed by a space and the name of the section on the second line, and a hash (`#`) followed by 79 percent (`%`) symbols on the last line. An example section denotation is provided below
 
 ```R
 #%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -61,11 +61,11 @@ Code sorting is case-insensitive, capitals and lowercase are of equal weight and
 
 ## `data.R`
 
-Unlike other source files, `data.R` has no code sections. This file simply contains documentation for included datasets, [sorted](https://github.com/satijalab/seurat-private/wiki/File-Structure#Code-Sorting) by the name of the provided dataset.
+Unlike other source files, `data.R` has no code sections. This file simply contains documentation for included datasets, [sorted](https://github.com/satijalab/seurat-private/wiki/Source-Code-File-Structure-and-Organization#Code-Sorting) by the name of the provided dataset.
 
 ## `generics.R`
 
-Unlike other source files, `generics.R` has no code sections. All code should be [alphanumericly sorted](https://github.com/satijalab/seurat-private/wiki/File-Structure#Code-Sorting).
+Unlike other source files, `generics.R` has no code sections. All code should be [alphanumericly sorted](https://github.com/satijalab/seurat-private/wiki/Source-Code-File-Structure-and-Organization#Code-Sorting).
 
 ## `visualization.R`
 
@@ -82,7 +82,7 @@ Unlike other source files, `visualization.R` uses custom code sections
 | `Seurat themes` | Themes to be added to ggplot2-based plots |
 | `Internal` | Standard R functions that are internal to Seurat and are not to be used by the end-user |
 
-Within each section, all code should be [alphanumericly sorted](https://github.com/satijalab/seurat-private/wiki/File-Structure#Code-Sorting).
+Within each section, all code should be [alphanumericly sorted](https://github.com/satijalab/seurat-private/wiki/Source-Code-File-Structure-and-Organization#Code-Sorting).
 
 ## File list
 
@@ -91,13 +91,13 @@ The following source files are present in Seurat's `R` directory
 | File | Contents |
 | ---- | -------- |
 | `clustering.R` | ... |
-| [`data.R`](https://github.com/satijalab/seurat-private/wiki/File-Structure#data.R) | Declarations and documentation for included datasets |
+| [`data.R`](https://github.com/satijalab/seurat-private/wiki/Source-Code-File-Structure-and-Organization#data.R) | Declarations and documentation for included datasets |
 | `differential_expression.R` | ... |
 | `dimensional_reduction.R` | ... |
-| [`generics.R`](https://github.com/satijalab/seurat-private/wiki/File-Structure#generics.R) | Any and all declarations for generics; this file has no code sections and all generic declarations should be sorted alphabetically |
+| [`generics.R`](https://github.com/satijalab/seurat-private/wiki/Source-Code-File-Structure-and-Organization#generics.R) | Any and all declarations for generics; this file has no code sections and all generic declarations should be sorted alphabetically |
 | `integration.R` | ... |
 | `objects.R` | Formal class definitions and associated functions and methods for interacting with said objects |
 | `preprocessing.R` | ... |
 | `RcppExports.R` | R functions for C++ code, not to be edited by hand |
 | `utilities.R` | ... |
-| [`visualization.R`](https://github.com/satijalab/seurat-private/wiki/File-Structure#vizualization.R) | Code for plotting data, has its own custom set of code sections |
+| [`visualization.R`](https://github.com/satijalab/seurat-private/wiki/Source-Code-File-Structure-and-Organization#vizualization.R) | Code for plotting data, has its own custom set of code sections |
