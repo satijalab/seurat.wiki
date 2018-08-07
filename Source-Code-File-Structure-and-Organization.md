@@ -91,13 +91,13 @@ The following source files are present in Seurat's `R` directory
 | File | Contents |
 | ---- | -------- |
 | `clustering.R` | ... |
-| [`data.R`](https://github.com/satijalab/seurat-private/wiki/Source-Code-File-Structure-and-Organization#data.R) | Declarations and documentation for included datasets |
+| [`data.R`](https://github.com/satijalab/seurat-private/wiki/Source-Code-File-Structure-and-Organization#datar) | Declarations and documentation for included datasets |
 | `differential_expression.R` | ... |
 | `dimensional_reduction.R` | ... |
-| [`generics.R`](https://github.com/satijalab/seurat-private/wiki/Source-Code-File-Structure-and-Organization#generics.R) | Any and all declarations for generics; this file has no code sections and all generic declarations should be sorted alphabetically |
+| [`generics.R`](https://github.com/satijalab/seurat-private/wiki/Source-Code-File-Structure-and-Organization#genericsr) | Any and all declarations for generics; this file has no code sections and all generic declarations should be sorted alphabetically |
 | `integration.R` | ... |
 | `objects.R` | Formal class definitions and associated functions and methods for interacting with said objects |
 | `preprocessing.R` | ... |
 | `RcppExports.R` | R functions for C++ code, not to be edited by hand |
 | `utilities.R` | ... |
-| [`visualization.R`](https://github.com/satijalab/seurat-private/wiki/Source-Code-File-Structure-and-Organization#vizualization.R) | Code for plotting data, has its own custom set of code sections |
+| [`visualization.R`](https://github.com/satijalab/seurat-private/wiki/Source-Code-File-Structure-and-Organization#vizualizationr) | Code for plotting data, has its own custom set of code sections |
