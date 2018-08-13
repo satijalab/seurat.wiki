@@ -8,6 +8,6 @@ Throughout all Seurat-related documentation and writing, the following styles fo
 
 ## Object Overview
 
-The center of all Seurat analyses is the `Seurat` object. The `Seurat` object serves as a collection of ...
+The center of all Seurat analyses is the `Seurat` object. The `Seurat` object serves as a collection of `Assay` and `DimReduc` objects, representing expression data and a dimensionality reduction of expression data, respectively. The `Assay` objects are designed to hold expression data from a single experiment, such as RNAseq gene expression, CITE-seq ADTs, cell hashtags, or imputed gene values. Each `Seurat` object can hold any combination of `Assay`s, allowing for a wide variety of multi-modal analyses.
 
 <!-- Why multiple assays -->

@@ -10,7 +10,7 @@ The `DimReduc` object represents a dimensional reduction taken upon the Seurat o
 | `assay.used` | Assay used to calculate this dimensional reduction |
 | `stdev` | Standard deviation for the dimensional reduction |
 | `key` | A character string to facilitate looking up features from a specific `DimReduc` |
-| `jackstraw` | ... |
+| `jackstraw` | Results from the `JackStraw` function |
 | `misc` | ... |
 
 ## Object Information
