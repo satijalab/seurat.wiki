@@ -1,11 +1,10 @@
-Want to add a code to Seurat? This document is intended to provide a description of the expected behavior/naming conventions for functions and their parameters. 
+Interesting in adding code to Seurat? We have an internal style guide that we try to follow to maintain coding consistency across developers, copied below. We encourage you to consider them when adding to the package. 
 
 # Code Style
 
-In general, we try to follow Google's [R Style Guide](https://google.github.io/styleguide/Rguide.xml), with the following exceptions and additions:
- - Use curly braces for every if/else statement, for/while loop, and function definition (including anonymous for use in `apply`)
+In general, we try to follow Google's [R Style Guide](https://google.github.io/styleguide/Rguide.xml), with the following additions:
  - Function documentation should use Roxygen syntax
- - All arguments, except the `...`, should be named in function calls (eg. use `print(x = 'hello')` instead of `print('hello')`)
+ - For clarity, all arguments, except the `...`, should be named in function calls (eg. use `print(x = 'hello')` instead of `print('hello')`)
 
 # Diagnostic Output
 
