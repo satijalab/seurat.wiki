@@ -2,6 +2,8 @@ The `Assay` class stores single cell data.
 
 For typical scRNA-seq experiments, a Seurat object will have a single Assay ("RNA"). This assay will also store multiple 'transformations' of the data, including raw counts (@counts slot), normalized data (@data slot), and scaled data for dimensional reduction (@scale.data slot).
 
+For more complex experiments, an object could contain multiple assays. These could include multi-modal data types (CITE-seq antibody-derived tags, ADTs), or imputed/batch-corrected measurements. Each of those assays has the option to store the same data transformations as well.
+
 ## Slots
 
 | Slot | Function |
@@ -40,7 +42,7 @@ Top 10 variable features:
 
 ## Data Access
 
-Accessing data from an `Assay` object is done in several ways. Expression data is accessed with the `GetAssayData` function. Pulling expression data from the `data` slot can also be done with the single `[` [extract operator](https://www.rdocumentation.org/packages/base/versions/3.5.1/topics/Extract). Adding expression data to either the `counts`, `data`, or `scale.data` slots can be done with `SetAssayData`. New data must have the same cells in the same order as the current expression data. Data added to `counts` or `data` must have the same features as the current expression data.
+Accessing data from an `Assay` object is done in several ways. Expression data is accessed with the `GetAssayData` function. Pulling expression data from the `data` slot can also be done with the single `[` [extract operator](https://www.rdocumentation.org/packages/base/versions/3.5.1/topics/Extract). Adding expression data to either the `counts`, `data`, or `scale.data` slots can be done with `SetAssayData`. New data must have the same cells in the same order as the current expression data. 
 
 ```R
 # Slicing data using the single [ extract operator can take
