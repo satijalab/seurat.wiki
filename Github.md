@@ -7,7 +7,8 @@ If you cannot find an existing issue that describes your bug or feature, please 
 ## Writing good bug reports and feature requests
 File a single issue per problem and feature request.
 * Do not enumerate multiple bugs or feature requests in the same issue
-* Do not add your issue as a comment to an existing issue unless it's for the identical input. Many issues look similar, but have different causes
+* Do not add your issue as a comment to an existing issue unless it's for the identical input. Many issues look similar, but have different causes.
+
 The more information you can provide, the more likely someone will be successful reproducing the issue and finding a fix.
 ## Bug reports
 When filing an issue, it's far more likely that the issue will be resolved quickly if you include a minimal reproducible example so that we can quickly verify the problem, and then figure out how to fix it. There are some things you need to include to make your example reproducible: required packages, data, code, and session info:
