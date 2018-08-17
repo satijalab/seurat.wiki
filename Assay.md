@@ -1,4 +1,6 @@
-The `Assay` class is where expression data is stored.
+The `Assay` class stores single cell data. 
+
+For typical scRNA-seq experiments, a Seurat object will have a single Assay ("RNA"). This assay will also store multiple 'transformations' of the data, including raw counts (@counts slot), normalized data (@data slot), and scaled data for dimensional reduction (@scale.data slot).
 
 ## Slots
 
