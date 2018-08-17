@@ -10,7 +10,7 @@ The `Seurat` object ...
 | `active.ident` | Identity classes for the current object |
 | `graphs` | A list of nearest neighbor graphs |
 | `reductions` | A list of DimReduc objects |
-| `project.name` | ... |
+| `project.name` | User-defined project name (optional) |
 | `tools` | Empty list. Tool developers can store any internal data from their methods here |
 | `misc` | Empty slot. User can store additional information here |
 | `version` | Seurat version used when creating the object |
