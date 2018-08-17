@@ -17,7 +17,7 @@
 ## Extending Seurat
  - [Package Conventions](https://github.com/satijalab/seurat-private/wiki/Package-Conventions)
  - [Source Code File Structure and Organization](https://github.com/satijalab/seurat-private/wiki/Source-Code-File-Structure-and-Organization)
- - [S3 methods](https://github.com/satijalab/seurat-private/wiki/S3-vs-S4)
+ - [S3 methods](https://github.com/satijalab/seurat-private/wiki/S3-methods)
 
 ## Github
  - [Submitting Issues](https://github.com/satijalab/seurat-private/wiki/Github#issues)
