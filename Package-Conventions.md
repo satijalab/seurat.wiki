@@ -60,31 +60,23 @@ and update with
 p.increment();
 ```
 
-# Plotting Functions
 
-Plotting functionality should be kept separate from any computation where possible. If the function can optionally produce plots (e.g. `FindVariableGenes`), the parameter controlling this should be named `do.plot`. When possible, plotting functions should use the [ggplot2](http://ggplot2.tidyverse.org/) framework over base R or other custom plotting frameworks. 
+## Plotting functions
 
-## Return value
+We suggest that plotting functions using `ggplot2` to generate the plots should return the `ggplot` object.  For constructing composite `ggplot` plots , we recommend using the `plot_grid` function from the `cowplot` package.
 
-All plotting functions that use `ggplot2` to generate the plots should return the `ggplot` object.  For constructing composite `ggplot` plots , we recommend using the `plot_grid` function from the `cowplot` package.
-
-## Parameter options for all plots
-
-All plotting functions should have the following parameter options (if applicable) to allow for easy manipulation of the plot:
+To allow for easy interoperability with our plotting functions, we suggest the following arguments for plotting functions
 
 * `plot.title` - accept a string for the plot title
 * `pt.size` - accepts a numeric to adjust the point size
 * `reduction.use` - accepts a string to select the dimensional reduction to use
 * `group.by` - accepts a string to set the grouping variable
-* `remove.legend` - accepts a boolean to toggle the legend off, default should be `FALSE`
+* `remove.legend` - accepts a boolean to toggle the legend off, default `FALSE`
 * `legend.position` - accepts a string to change the legend position
-* `dark.theme` - accepts a boolean to toggle on the dark theme, default should be `FALSE`
+* `dark.theme` - accepts a boolean to toggle on the dark theme, default `FALSE`
 * `cells.use` - accepts a vector of cell names to allowing plotting a subset of cells
 
 # Accessing and Modifying internal slots
 
-All access to internal Seurat object slots should be done though the provided accessor(`GetXXX`)/mutator(`SetXXX`) functions. 
+We have provided accessor(`GetXXX`)/mutator(`SetXXX`) functions for accessing and setting internal slots.  
 
-# Common Parameter Names
-
-* `seed.use` Setting any random seed. Preferred default is [42](https://en.wikipedia.org/wiki/42_(number)).
