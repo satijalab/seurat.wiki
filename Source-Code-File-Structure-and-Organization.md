@@ -77,6 +77,7 @@ Unlike other source files, `visualization.R` uses custom code sections
 | `Expression by identity plots` | Plotting functions that use `ExIPlot` |
 | `Dimensional reduction plots` | Plotting functions that use `SingleDimPlot` |
 | `Scatter plots` | Plotting functions that use `SingleCorPlot` |
+| `Polygon plots` | Plotting functions that use `SinglePolyPlot` |
 | `Other plotting functions` | Plotting functions that use their own underlying plotting code
 | `Exported utility functions` | Standard R functions that do not do any plotting themselves, are exported, and used by the end-user |
 | `Seurat themes` | Themes to be added to ggplot2-based plots |
@@ -90,14 +91,14 @@ The following source files are present in Seurat's `R` directory
 
 | File | Contents |
 | ---- | -------- |
-| `clustering.R` | ... |
+| `clustering.R` | Code used in clustering datasets |
 | [`data.R`](https://github.com/satijalab/seurat/wiki/Source-Code-File-Structure-and-Organization#datar) | Declarations and documentation for included datasets |
-| `differential_expression.R` | ... |
-| `dimensional_reduction.R` | ... |
+| `differential_expression.R` | Code for finding differentially expressed features and any associated methods |
+| `dimensional_reduction.R` | Methods for reducing dimensionality of single-cell expression data |
 | [`generics.R`](https://github.com/satijalab/seurat/wiki/Source-Code-File-Structure-and-Organization#genericsr) | Any and all declarations for generics; this file has no code sections and all generic declarations should be sorted alphabetically |
 | `integration.R` | ... |
 | `objects.R` | Formal class definitions and associated functions and methods for interacting with said objects |
-| `preprocessing.R` | ... |
+| `preprocessing.R` | Functions and methods leading up to dimensional reduction, clustering, and differential expression |
 | `RcppExports.R` | R functions for C++ code, not to be edited by hand |
-| `utilities.R` | ... |
+| `utilities.R` | Various tools used throughout Seurat |
 | [`visualization.R`](https://github.com/satijalab/seurat/wiki/Source-Code-File-Structure-and-Organization#visualizationr) | Code for plotting data, has its own custom set of code sections |
