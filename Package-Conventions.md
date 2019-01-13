@@ -66,14 +66,16 @@ We suggest that plotting functions using `ggplot2` to generate the plots should 
 
 To allow for easy interoperability with our plotting functions, we suggest the following arguments for plotting functions
 
-* `plot.title` - accept a string for the plot title
+<!-- * `plot.title` - accept a string for the plot title -->
 * `pt.size` - accepts a numeric to adjust the point size
-* `reduction.use` - accepts a string to select the dimensional reduction to use
+* `reduction` - accepts a string to select the dimensional reduction to use
 * `group.by` - accepts a string to set the grouping variable
-* `remove.legend` - accepts a boolean to toggle the legend off, default `FALSE`
-* `legend.position` - accepts a string to change the legend position
-* `dark.theme` - accepts a boolean to toggle on the dark theme, default `FALSE`
-* `cells.use` - accepts a vector of cell names to allowing plotting a subset of cells
+<!-- * `remove.legend` - accepts a boolean to toggle the legend off, default `FALSE` -->
+<!-- * `legend.position` - accepts a string to change the legend position -->
+<!-- * `dark.theme` - accepts a boolean to toggle on the dark theme, default `FALSE` -->
+* `cells` - accepts a vector of cell names to allowing plotting a subset of cells
+
+Any task that can be done by adding components to a `ggplot` object should not be part of the plotting function. For example, adding a dark theme or removing a legend can be done with ggplot2's `theme` (or `DarkTheme` and `NoLegend` in Seurat). As such, these tasks should be handled outside of the plotting function.
 
 # Accessing and Modifying internal slots
 
