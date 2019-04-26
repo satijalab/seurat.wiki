@@ -12,7 +12,7 @@ We encourage you to submit an issue to our GitHub repository if you have any que
 
 If you'd like to contribute new features or bug fixes to Seurat, we would welcome a Pull Request (PR) through GitHub! A few things to keep in mind when doing so:
 - You can read about the general procedure for making pull requests at : https://help.github.com/articles/about-pull-requests/
-- PRs should be made with `release/3.0` as the base branch.
+- PRs should be made with `develop` as the base branch.
 - To help ensure that new code additions don't conflict with existing functionality, we have 'continuous integration' tests implemented through (Travis CI and AppVeyor). You can read more about how this works [here](https://docs.travis-ci.com/user/for-beginners/). 
 - We've put together a brief list [Package conventions](https://github.com/satijalab/seurat/wiki/Package-Conventions) section to help maintain a consistent coding style.
 - If adding new functionality, please consider adding a minimal example in the documentation
