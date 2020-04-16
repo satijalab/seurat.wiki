@@ -72,15 +72,15 @@ RP11-206L10.2    -0.03596234    -0.17689415    -0.09997719
 # SetAssayData example...
 ```
 
-Cell-level meta data can be accessed with the single `[` [extract operator](https://www.rdocumentation.org/packages/base/versions/3.5.1/topics/Extract) or using the `$` sigil. Pulling with the `$` sigil means only one bit of meta data can be pulled at a time, though tab-autocompletion has been enabled for it, making it ideal for interactive use. Adding cell-level meta data can be set using the single `[` [extract operator](https://www.rdocumentation.org/packages/base/versions/3.5.1/topics/Extract) as well, or by using `AddMetaData`.
+Cell-level meta data can be accessed with the single `[[` [extract operator](https://www.rdocumentation.org/packages/base/versions/3.5.1/topics/Extract) or using the `$` sigil. Pulling with the `$` sigil means only one bit of meta data can be pulled at a time, though tab-autocompletion has been enabled for it, making it ideal for interactive use. Adding cell-level meta data can be set using the single `[[` [extract operator](https://www.rdocumentation.org/packages/base/versions/3.5.1/topics/Extract) as well, or by using `AddMetaData`.
 
 ```R
 # Cell-level meta data is stored as a data frame
 # Standard data frame functions work on the meta data data frame
-> colnames(x = pbmc[])
+> colnames(x = pbmc[[]])
 [1] "nGene"        "nUMI"         "orig.ident"   "percent.mito" "res.0.6"
 # One can pull multiple values from the data frame at any time
-> head(x = pbmc[c('nUMI', 'percent.mito')])
+> head(x = pbmc[[c('nUMI', 'percent.mito')]])
                nUMI percent.mito
 AAACATACAACCAC 2421  0.030177759
 AAACATTGAGCTAC 4903  0.037935958
@@ -100,7 +100,7 @@ AAACCGTGTATGCG  0.012244898
 AAACGCACTGGTAC  0.016643551
 # Passing `drop = TRUE` will turn the meta data into a names vector
 # with each entry being named for the cell it corresponds to
-> head(x = pbmc['res.0.6', drop = TRUE])
+> head(x = pbmc[['res.0.6', drop = TRUE]])
 AAACATACAACCAC AAACATTGAGCTAC AAACATTGATCAGC AAACCGTGCTTCCG AAACCGTGTATGCG
            "0"            "2"            "0"            "1"            "5"
 AAACGCACTGGTAC
@@ -146,7 +146,6 @@ utils::methods(class = 'Seurat')
 ```
 
  - `[`
- - `[<-`
  - `[[`
  - `[[<-`
  - `colMeans`
