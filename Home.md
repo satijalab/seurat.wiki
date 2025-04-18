@@ -67,19 +67,21 @@ Push your feature branch to your fork:
 git push origin <branch-name>
 ```
 
+When you feel that your work is finished, create a pull request by following GitHub's guide and request a review from [@rsatija](https://github.com/rsatija). 
+
 Before submitting a pull request, please ensure that:
 
-- You have added a description of your updates to the package's [changelog](https://github.com/satijalab/seurat/blob/main/NEWS.md)
 - You have updated and regenerated all documentation with `roxygen2` — see [Roxygen2's documentation](https://roxygen2.r-lib.org/) for guidance
-- You have incremented the package version*
-- You have written or updated tests for your changes**
+- You have written or updated tests for your changes*
 - All tests are passing
 
-*_`origin/main` always contains a pre-release version of `Seurat` - version bumps should increment the pre-release version number (e.g. `5.0.2.9001` -> `5.0.2.9002`)._
+Once your pull request has been approved but before it has been merged a maintainer will 
+- Incremented the package version*
+- Add a description of your updates to the package's [changelog](https://github.com/satijalab/seurat/blob/main/NEWS.md)
 
-**_The current test coverage for the package is a bit limited. While we encourage contributors to write unit tests for their changes, it is not mandatory. If no tests are introduced or updated, please include a small reproducible example of your fix/feature in the description of your pull request._
+*_The current test coverage for the package is a bit limited. While we encourage contributors to write unit tests for their changes, it is not mandatory. If no tests are introduced or updated, please include a small reproducible example of your fix/feature in the description of your pull request._
 
-When you feel that your work is finished, create a pull request by following GitHub's guide and request a review from [@rsatija](https://github.com/rsatija) and/or [@dcollins15](https://github.com/dcollins15). 
+**_`origin/main` always contains a pre-release version of `Seurat` - version bumps should increment the pre-release version number (e.g. `5.0.2.9001` -> `5.0.2.9002`)._
 
 ## Style Guide
 
