@@ -67,9 +67,9 @@ Push your feature branch to your fork:
 git push origin <branch-name>
 ```
 
-When you feel that your work is finished, create a pull request by following GitHub's guide and request a review from [@rsatija](https://github.com/rsatija). 
+When you feel that your work is finished, create a pull request by following GitHub's [guide](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request) and request a review from [@rsatija](https://github.com/rsatija). 
 
-Before submitting a pull request, please ensure that:
+Before submitting the request, please ensure that:
 
 - You have updated and regenerated all documentation with `roxygen2` — see [Roxygen2's documentation](https://roxygen2.r-lib.org/) for guidance
 - You have written or updated tests for your changes*
