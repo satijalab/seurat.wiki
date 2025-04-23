@@ -1,5 +1,3 @@
-# Contributor's Guide
-
 Thank you for your interest in contributing.
 
 ## Initial Setup
