@@ -8,6 +8,8 @@ Same as for contributors, except there's no need to fork your own copy of the re
 
 One of the maintainer's main responsibilities is making sure that PRs are properly reviewed and merged. If a PR makes changes to the core package (i.e. any file _not_ listed in ``) then the version must be bumped. Always rebase onto `main` before merging a PR to keep the Git history linear (you can generally do this in the GitHub UI). 
 
+When merging a pull request into `main`, be sure to always make a merge commit (do not squash merge). 
+
 # Release Cycle
 
 Our release cycle follows a continuous delivery model backed by GitHub Actions. The `main` branch is always kept production‑ready, with automated checks running on every pull request & push. We cut releases when we decide there are sufficient new features and fixes merged, or on a regular schedule (e.g., quarterly). Each release goes through a dedicated branch and final preparation before publication, according to [GitLab Flow](https://docs.gitlab.co.jp/ee/topics/gitlab_flow.html#release-branches-with-gitlab-flow).
