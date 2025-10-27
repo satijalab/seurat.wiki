@@ -51,7 +51,7 @@ git push origin release/{major.minor.version}
 Use the following template for your PR description:
 
 ```
-Final updates before submitting `SeuratObject` v{MAJOR}.{MINOR}.{PATCH} to CRAN 🚀 
+Final updates before submitting `Seurat` v{MAJOR}.{MINOR}.{PATCH} to CRAN 🚀 
 
 - [x] Bump version
 - [x] Finalize changelog
@@ -62,15 +62,17 @@ Final updates before submitting `SeuratObject` v{MAJOR}.{MINOR}.{PATCH} to CRAN 
 - [ ] Update CRAN comments
 ```
 
-### Run [Reverse Dependency Checks](https://github.com/satijalab/seurat-object/actions/workflows/reverse_dependency_checks.yaml)
+### Run [Reverse Dependency Checks](https://github.com/satijalab/seurat/actions/workflows/reverse_dependency_checks.yaml)
 
 ### Build the package
+
+**Make sure to run this on the `release` branch.**
 
 Use the `satijalab/seurat-ci:latest` Docker image for a reproducible environment:
 
 ```bash
 docker pull satijalab/seurat-ci:latest
-docker run --rm -it -v .:/seurat-object satijalab/seurat-ci:latest bash
+docker run --rm -it -v .:/seurat satijalab/seurat-ci:latest bash
 ```
 
 From inside the container:
@@ -108,4 +110,6 @@ git push origin cran --force-with-lease
 
 ### Rebuild and deploy package docs
 
-Run the [Documentation](https://github.com/satijalab/seurat-object/actions/workflows/documentation.yaml) Action to rebuild the `pkgdown` site and deploy it the GitHub Pages. Make sure to select the `Deploy to Pages` option. 
+[Needs editing] Add link here, following https://github.com/satijalab/seurat-object/actions/workflows/documentation.yaml
+
+Run the **Documentation** Action to rebuild the `pkgdown` site and deploy it the GitHub Pages. Make sure to select the `Deploy to Pages` option. 
