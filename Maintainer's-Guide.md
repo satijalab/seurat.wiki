@@ -29,7 +29,7 @@ Once a release branch is cut:
 ```bash
 git fetch origin
 git checkout -b v{MAJOR}.{MINOR}-stable
-git push origin v{MAJOR}.{MINOR}-stable
+git push -u origin v{MAJOR}.{MINOR}-stable
 ```
 
 ### Start a new branch for final release prep
