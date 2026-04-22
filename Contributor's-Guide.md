@@ -31,7 +31,7 @@ Fetch new commits from the `upstream` repository:
 git fetch upstream
 ```
 
-Next, create a new branch based off the `upstream` repository's `main` branch - the branch name should help to indicate the change being made:
+Next, create a new branch based off the `upstream` repository's `main` branch - the branch name should help to indicate the change being made. (Use `feat/*` for new features, `fix/*` for bug fixes, and `docs/*` for documentation updates.)
 
 ```
 git checkout -b <branch-name> upstream/main
