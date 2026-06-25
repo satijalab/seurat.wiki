@@ -110,6 +110,4 @@ git push origin cran --force-with-lease
 
 ### Rebuild and deploy package docs
 
-[Needs editing] Add link here, following https://github.com/satijalab/seurat-object/actions/workflows/documentation.yaml
-
-Run the **Documentation** Action to rebuild the `pkgdown` site and deploy it the GitHub Pages. Make sure to select the `Deploy to Pages` option. 
+[Needs editing] This is currently a manual process using `pkgdown`.
