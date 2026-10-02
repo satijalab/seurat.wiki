@@ -80,6 +80,8 @@ From inside the container:
 ```bash
 cd seurat/
 installDeps.r -s
+Rscript -e 'pak::pak()'
+Rscript -e 'rcmdcheck::rcmdcheck(path = "Seurat_X.X.X.tar.gz", args = "--as-cran", repos = c(CRAN = "https://cloud.r-project.org"))'
 R CMD build .
 ```
 
