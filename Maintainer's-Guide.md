@@ -81,8 +81,8 @@ From inside the container:
 cd seurat/
 installDeps.r -s
 Rscript -e 'pak::pak()'
-Rscript -e 'rcmdcheck::rcmdcheck(path = "Seurat_X.X.X.tar.gz", args = "--as-cran", repos = c(CRAN = "https://cloud.r-project.org"))'
 R CMD build .
+Rscript -e 'rcmdcheck::rcmdcheck(path = "Seurat_X.X.X.tar.gz", args = "--as-cran", repos = c(CRAN = "https://cloud.r-project.org"))'
 ```
 
 ### Submit package to the [win-builder](https://win-builder.r-project.org/) (R-release, R-devel, R-oldrel)
